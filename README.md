@@ -26,11 +26,13 @@
    docker exec -it chat_client1 python client.py
    docker exec -it chat_client2 python client.py
    
-<img width="1917" height="958" alt="Screenshot 2026-11-27 102318" src="https://github.com/user-attachments/assets/5f13fd7b-01b6-4605-95dd-72d1abf0100f" />
+<img width="952" height="997" alt="Screenshot 2026-11-27 102148" src="https://github.com/user-attachments/assets/b618bee0-49c9-4eb1-bd43-284f1f90199d" />
+
 
 ## 🧹 วิธีหยุดการทำงาน
 ใช้คำสั่งนี้ในโฟลเดอร์ที่มี `docker-compose.yml`:
 ```bash
 docker-compose down
 ```
-   
+
+
